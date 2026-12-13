@@ -20,4 +20,13 @@ class CourseToolkitTest {
 
         assertFalse(result);
     }
+
+    @Test
+    void returnsTrueForZero() {
+        int number = 0;
+
+        boolean result = CourseToolkit.isEven(number);
+
+        assertTrue(result);
+    }
 }

@@ -1,0 +1,6 @@
+id;label;source;featureCount;status
+S-101;cat;camera-1;128;READY
+S-102;собака;"камера; 2";64;RAW
+S-103;лиса;camera-1;bad;READY
+S-104;тигр;camera-3;32;UNKNOWN
+S-105;"кот ""Барсик""";архив;16;REJECTED

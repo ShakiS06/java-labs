@@ -20,9 +20,12 @@ class CourseToolkitTest {
 
         assertFalse(result);
     }
-        @Test
+
+    @Test
     void returnsTrueForZero() {
-        boolean result = CourseToolkit.isEven(0);
+        int number = 0;
+
+        boolean result = CourseToolkit.isEven(number);
 
         assertTrue(result);
     }
